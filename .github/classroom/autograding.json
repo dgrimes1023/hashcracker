@@ -1,0 +1,134 @@
+{
+  "tests": [
+    {
+      "name": "Install MPI",
+      "setup": "sudo apt-get install libopenmpi3 libopenmpi-dev",
+      "run": "true",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 0
+    },
+    {
+      "name": "compile",
+      "setup": "make clean ; chmod a+rx test.*",
+      "run": "make",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.0",
+      "setup": "",
+      "run": "./test.0",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 1
+    },
+    {
+      "name": "test.1",
+      "setup": "",
+      "run": "./test.1",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.2",
+      "setup": "",
+      "run": "./test.2",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.3",
+      "setup": "",
+      "run": "./test.3",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.4",
+      "setup": "",
+      "run": "./test.4",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 1
+    },
+    {
+      "name": "test.5",
+      "setup": "",
+      "run": "./test.5",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.6",
+      "setup": "",
+      "run": "./test.6",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.7",
+      "setup": "",
+      "run": "./test.7",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 1,
+      "points": 1
+    },
+    {
+      "name": "test.s",
+      "setup": "",
+      "run": "./test.s",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 1
+    },
+    {
+      "name": "test.m",
+      "setup": "",
+      "run": "./test.m",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 1
+    },
+    {
+      "name": "test.f",
+      "setup": "",
+      "run": "./test.f",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 2,
+      "points": 1
+    }
+  ]
+}
